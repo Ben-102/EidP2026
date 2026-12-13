@@ -1,6 +1,6 @@
 # Aufgabe 04-02
 #  TODO: Ihre Lösung hier
-zahl = 1
+zahl = 7
 
 while zahl < 101:
     if zahl % 3 == 0:
